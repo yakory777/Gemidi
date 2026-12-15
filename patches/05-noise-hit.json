@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "title": "Шумовой удар",
+  "instances": {
+    "noise": "noise",
+    "filter": "vcf",
+    "amp": "vca",
+    "env": "adsr",
+    "ctrl": "ctrl",
+    "out": "output"
+  },
+  "connections": [
+    {
+      "from": "noise.white",
+      "to": "filter.in"
+    },
+    {
+      "from": "filter.bp",
+      "to": "amp.in"
+    },
+    {
+      "from": "env.out",
+      "to": "amp.cv"
+    },
+    {
+      "from": "ctrl.gate",
+      "to": "env.gate"
+    },
+    {
+      "from": "amp.out",
+      "to": "out.in"
+    }
+  ],
+  "settings": {
+    "env": {
+      "attack_s": 0.002,
+      "decay_s": 0.15,
+      "sustain": 0,
+      "release_s": 0.05
+    },
+    "filter": {
+      "cutoff_hz": 1500
+    }
+  },
+  "expected": "Короткий шумовой звук; требует BP в физическом VCF."
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "title": "Базовый голос",
+  "instances": {
+    "vco1": "vco",
+    "filter": "vcf",
+    "amp": "vca",
+    "env": "adsr",
+    "ctrl": "ctrl",
+    "out": "output"
+  },
+  "connections": [
+    {
+      "from": "vco1.out",
+      "to": "filter.in"
+    },
+    {
+      "from": "filter.lp",
+      "to": "amp.in"
+    },
+    {
+      "from": "amp.out",
+      "to": "out.in"
+    },
+    {
+      "from": "ctrl.pitch",
+      "to": "vco1.pitch"
+    },
+    {
+      "from": "ctrl.gate",
+      "to": "env.gate"
+    },
+    {
+      "from": "env.out",
+      "to": "amp.cv"
+    }
+  ],
+  "settings": {
+    "vco1": {
+      "wave": "saw",
+      "frequency_hz": 220
+    },
+    "env": {
+      "attack_s": 0.02,
+      "decay_s": 0.2,
+      "sustain": 0.6,
+      "release_s": 0.3
+    }
+  },
+  "expected": "Нажатие CTRL запускает ноту; отпускание — затухание."
+}

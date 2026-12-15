@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "title": "Вибрато",
+  "instances": {
+    "vco1": "vco",
+    "lfo": "lfo",
+    "out": "output"
+  },
+  "connections": [
+    {
+      "from": "lfo.out",
+      "to": "vco1.fm"
+    },
+    {
+      "from": "vco1.out",
+      "to": "out.in"
+    }
+  ],
+  "settings": {
+    "vco1": {
+      "frequency_hz": 220,
+      "fm_depth": "small"
+    },
+    "lfo": {
+      "rate_hz": 5
+    }
+  },
+  "expected": "Периодически меняется высота. Начать с малой глубины FM."
+}

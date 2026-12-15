@@ -1,0 +1,21 @@
+menu "CHIMERA prototype"
+config CHIMERA_BOARD_REVIEWED
+    bool "I reviewed the exact board schematic and external DAC wiring"
+    default n
+config CHIMERA_I2S_OUTPUT
+    bool "Enable experimental I2S output instead of dry-run"
+    depends on CHIMERA_BOARD_REVIEWED
+    default n
+config CHIMERA_BCLK
+    int "I2S BCLK GPIO (-1 = unassigned)"
+    range -1 30
+    default -1
+config CHIMERA_WS
+    int "I2S WS/LRCLK GPIO (-1 = unassigned)"
+    range -1 30
+    default -1
+config CHIMERA_DOUT
+    int "I2S DOUT to DAC DIN GPIO (-1 = unassigned)"
+    range -1 30
+    default -1
+endmenu

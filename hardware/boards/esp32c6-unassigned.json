@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "target": "esp32c6",
+  "board": "UNASSIGNED",
+  "approved": false,
+  "pins": {
+    "i2s_bclk": null,
+    "i2s_ws": null,
+    "i2s_dout": null
+  },
+  "notes": "No wiring is approved. Choose board schematic before assigning GPIO. This profile is documentation, not auto-loaded by firmware."
+}

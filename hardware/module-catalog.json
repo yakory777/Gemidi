@@ -1,0 +1,304 @@
+{
+  "schema_version": 1,
+  "modules": [
+    {
+      "id": "vco",
+      "name": "VCO",
+      "purpose": "Генератор периодического звука",
+      "status": "design-brief",
+      "ports": {
+        "pitch": {
+          "direction": "in",
+          "type": "cv"
+        },
+        "fm": {
+          "direction": "in",
+          "type": "cv"
+        },
+        "out": {
+          "direction": "out",
+          "type": "audio"
+        }
+      }
+    },
+    {
+      "id": "noise",
+      "name": "NOISE",
+      "purpose": "Шумовой источник",
+      "status": "design-brief",
+      "ports": {
+        "white": {
+          "direction": "out",
+          "type": "audio"
+        },
+        "pink": {
+          "direction": "out",
+          "type": "audio"
+        }
+      }
+    },
+    {
+      "id": "mix",
+      "name": "MIX",
+      "purpose": "Сумматор сигналов",
+      "status": "design-brief",
+      "ports": {
+        "in1": {
+          "direction": "in",
+          "type": "audio"
+        },
+        "in2": {
+          "direction": "in",
+          "type": "audio"
+        },
+        "in3": {
+          "direction": "in",
+          "type": "audio"
+        },
+        "out": {
+          "direction": "out",
+          "type": "audio"
+        }
+      }
+    },
+    {
+      "id": "vcf",
+      "name": "VCF",
+      "purpose": "Управляемый фильтр",
+      "status": "design-brief",
+      "ports": {
+        "in": {
+          "direction": "in",
+          "type": "audio"
+        },
+        "cv": {
+          "direction": "in",
+          "type": "cv"
+        },
+        "lp": {
+          "direction": "out",
+          "type": "audio"
+        },
+        "hp": {
+          "direction": "out",
+          "type": "audio"
+        },
+        "bp": {
+          "direction": "out",
+          "type": "audio"
+        }
+      }
+    },
+    {
+      "id": "vca",
+      "name": "VCA",
+      "purpose": "Управляемый коэффициент передачи",
+      "status": "design-brief",
+      "ports": {
+        "in": {
+          "direction": "in",
+          "type": "audio"
+        },
+        "cv": {
+          "direction": "in",
+          "type": "cv"
+        },
+        "out": {
+          "direction": "out",
+          "type": "audio"
+        }
+      }
+    },
+    {
+      "id": "adsr",
+      "name": "ADSR",
+      "purpose": "Генератор огибающей",
+      "status": "design-brief",
+      "ports": {
+        "gate": {
+          "direction": "in",
+          "type": "gate"
+        },
+        "out": {
+          "direction": "out",
+          "type": "cv"
+        }
+      }
+    },
+    {
+      "id": "lfo",
+      "name": "LFO",
+      "purpose": "Медленный генератор управления",
+      "status": "design-brief",
+      "ports": {
+        "out": {
+          "direction": "out",
+          "type": "cv"
+        }
+      }
+    },
+    {
+      "id": "ctrl",
+      "name": "CTRL",
+      "purpose": "Ручное управление",
+      "status": "design-brief",
+      "ports": {
+        "pitch": {
+          "direction": "out",
+          "type": "cv"
+        },
+        "gate": {
+          "direction": "out",
+          "type": "gate"
+        },
+        "trigger": {
+          "direction": "out",
+          "type": "gate"
+        }
+      }
+    },
+    {
+      "id": "output",
+      "name": "OUTPUT",
+      "purpose": "Согласование и прослушивание",
+      "status": "design-brief",
+      "ports": {
+        "in": {
+          "direction": "in",
+          "type": "audio"
+        },
+        "line": {
+          "direction": "out",
+          "type": "line"
+        }
+      }
+    },
+    {
+      "id": "scope",
+      "name": "SCOPE",
+      "purpose": "Измерение сигнала",
+      "status": "design-brief",
+      "ports": {
+        "in": {
+          "direction": "in",
+          "type": "audio"
+        }
+      }
+    },
+    {
+      "id": "util",
+      "name": "UTIL",
+      "purpose": "Служебная обработка CV",
+      "status": "design-brief",
+      "ports": {
+        "in": {
+          "direction": "in",
+          "type": "cv"
+        },
+        "out": {
+          "direction": "out",
+          "type": "cv"
+        },
+        "mult-in": {
+          "direction": "in",
+          "type": "cv"
+        },
+        "mult1": {
+          "direction": "out",
+          "type": "cv"
+        },
+        "mult2": {
+          "direction": "out",
+          "type": "cv"
+        }
+      }
+    },
+    {
+      "id": "seq",
+      "name": "SEQ",
+      "purpose": "Пошаговое управление",
+      "status": "design-brief",
+      "ports": {
+        "clock": {
+          "direction": "in",
+          "type": "gate"
+        },
+        "pitch": {
+          "direction": "out",
+          "type": "cv"
+        },
+        "gate": {
+          "direction": "out",
+          "type": "gate"
+        }
+      }
+    },
+    {
+      "id": "sample-hold",
+      "name": "S&H",
+      "purpose": "Выборка и удержание",
+      "status": "design-brief",
+      "ports": {
+        "in": {
+          "direction": "in",
+          "type": "cv"
+        },
+        "trigger": {
+          "direction": "in",
+          "type": "gate"
+        },
+        "out": {
+          "direction": "out",
+          "type": "cv"
+        }
+      }
+    },
+    {
+      "id": "wavefolder",
+      "name": "FOLDER",
+      "purpose": "Нелинейное формирование",
+      "status": "design-brief",
+      "ports": {
+        "in": {
+          "direction": "in",
+          "type": "audio"
+        },
+        "cv": {
+          "direction": "in",
+          "type": "cv"
+        },
+        "out": {
+          "direction": "out",
+          "type": "audio"
+        }
+      }
+    },
+    {
+      "id": "ring",
+      "name": "RING",
+      "purpose": "Перемножитель сигналов",
+      "status": "design-brief",
+      "ports": {
+        "x": {
+          "direction": "in",
+          "type": "audio"
+        },
+        "y": {
+          "direction": "in",
+          "type": "audio"
+        },
+        "out": {
+          "direction": "out",
+          "type": "audio"
+        }
+      }
+    },
+    {
+      "id": "power",
+      "name": "POWER",
+      "purpose": "Питание кассет",
+      "status": "design-brief",
+      "ports": {}
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "title": "Тремоло",
+  "instances": {
+    "vco1": "vco",
+    "lfo": "lfo",
+    "util": "util",
+    "amp": "vca",
+    "out": "output"
+  },
+  "connections": [
+    {
+      "from": "vco1.out",
+      "to": "amp.in"
+    },
+    {
+      "from": "lfo.out",
+      "to": "util.in"
+    },
+    {
+      "from": "util.out",
+      "to": "amp.cv"
+    },
+    {
+      "from": "amp.out",
+      "to": "out.in"
+    }
+  ],
+  "settings": {
+    "lfo": {
+      "rate_hz": 4
+    },
+    "util": {
+      "scale": 0.5,
+      "offset_v": 2.5
+    }
+  },
+  "expected": "Громкость пульсирует. UTIL преобразует ±5 В в 0…5 В; сначала проверить прибором."
+}

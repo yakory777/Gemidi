@@ -1,0 +1,11 @@
+category,item,quantity,status,selection_notes
+digital,ESP32-C6 development board,1,TBD,Choose exact board and schematic
+audio,I2S DAC or codec,1,TBD,24 kHz; 16-bit Philips stereo; no mandatory MCLK for starter
+cv,DC-capable DAC,TBD,TBD,Pitch accuracy; voltage reference; output buffer
+analog,Op-amps and VCA/OTA,TBD,TBD,Depends on circuit and power rails
+connectors,3.5 mm TS jacks,TBD,TBD,Panel thickness and switching contacts
+controls,Potentiometers knobs buttons,TBD,TBD,Choose before panel drilling
+power,Protected isolated power assembly,1,TBD,Calculate all rails and USB isolation
+mechanical,Cassette shells and panels,TBD,concept,Fit to selected PCB and controls
+measurement,External lab scope and multimeter,1,required,For prototype acceptance
+audio,Output amplifier and load,1,TBD,Do not connect speaker to GPIO or line DAC

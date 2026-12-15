@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "title": "Биения",
+  "instances": {
+    "vco1": "vco",
+    "vco2": "vco",
+    "mix": "mix",
+    "out": "output"
+  },
+  "connections": [
+    {
+      "from": "vco1.out",
+      "to": "mix.in1"
+    },
+    {
+      "from": "vco2.out",
+      "to": "mix.in2"
+    },
+    {
+      "from": "mix.out",
+      "to": "out.in"
+    }
+  ],
+  "settings": {
+    "vco1": {
+      "wave": "sine",
+      "frequency_hz": 220
+    },
+    "vco2": {
+      "wave": "sine",
+      "frequency_hz": 222
+    }
+  },
+  "expected": "Около двух пульсаций в секунду при близких уровнях."
+}

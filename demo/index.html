@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHIMERA · лаборатория звука</title><link rel="stylesheet" href="style.css"></head>
+<body><header><span class="brand">CHIMERA / LAB 01</span><span class="tag">ИНТЕРАКТИВНЫЙ ПРОТОТИП</span>
+<h1>Услышь, как работает сигнал.</h1><p>Два генератора, фильтр, огибающая и модуляция. Меняй один параметр, слушай и наблюдай.</p>
+<button id="start">Включить звук</button><button id="mute" disabled>Отключить звук</button>
+<p id="status" role="status">Звук выключен. Начни с небольшой громкости устройства.</p></header>
+<main><div class="modules">
+<section><span class="num">01 / ИСТОЧНИК</span><h2>VCO ×2</h2>
+<label for="freq">Частота <output id="freq-out"></output></label><input id="freq" type="range" min="40" max="1000" value="220" step="1">
+<label for="wave">Форма сигнала</label><select id="wave"><option value="sine">Синус</option><option value="triangle">Треугольник</option><option value="sawtooth">Пила</option><option value="square">Прямоугольник</option></select>
+<label for="osc2">Второй VCO <output id="osc2-out"></output></label><input id="osc2" type="range" min="0" max="1" value="0" step="0.01">
+<label for="detune">Расстройка второго <output id="detune-out"></output></label><input id="detune" type="range" min="-40" max="40" value="15.67" step="0.01">
+<p>Для биений включи второй VCO и установи небольшую расстройку.</p></section>
+<section><span class="num">02 / СПЕКТР</span><h2>VCF</h2>
+<label for="cutoff">Частота среза <output id="cutoff-out"></output></label><input id="cutoff" type="range" min="40" max="10000" value="3000" step="1">
+<label for="q">Резонанс Q <output id="q-out"></output></label><input id="q" type="range" min="0.1" max="8" value="0.707" step="0.001">
+<p>Выбери пилу и опускай срез: высокие гармоники ослабляются. Здесь Web Audio biquad LP; C-ядро использует другой фильтр.</p>
+<h3>LFO → высота VCO</h3>
+<label for="rate">Скорость <output id="rate-out"></output></label><input id="rate" type="range" min="0.1" max="15" value="5" step="0.1">
+<label for="depth">Глубина <output id="depth-out"></output></label><input id="depth" type="range" min="0" max="100" value="0" step="1">
+</section>
+<section><span class="num">03 / ВРЕМЯ И УРОВЕНЬ</span><h2>ADSR → VCA</h2>
+<label for="attack">Attack <output id="attack-out"></output></label><input id="attack" type="range" min="0.005" max="2" value="0.03" step="0.005">
+<label for="decay">Decay <output id="decay-out"></output></label><input id="decay" type="range" min="0.005" max="2" value="0.25" step="0.005">
+<label for="sustain">Sustain <output id="sustain-out"></output></label><input id="sustain" type="range" min="0" max="1" value="0.6" step="0.01">
+<label for="release">Release <output id="release-out"></output></label><input id="release" type="range" min="0.005" max="3" value="0.4" step="0.005">
+<button id="gate" disabled>Удерживай GATE / пробел</button><p>Sustain — уровень; A, D и R — время. Новые настройки огибающей применяются при следующем нажатии.</p></section>
+</div>
+<section class="scope"><div><span class="num">04 / НАБЛЮДЕНИЕ</span><h2>Осциллограмма выхода</h2></div><canvas id="scope" width="1000" height="220" aria-label="Осциллограмма выходного сигнала"></canvas><p>Показана форма нормализованного цифрового сигнала, не напряжение реальных разъёмов.</p></section>
+<section class="tasks"><h2>Попробуй три опыта</h2><ol><li>Синус → пила: сравни слуховое впечатление и форму волны.</li><li>Второй VCO = 1, расстройка около 16 центов: услышь биения.</li><li>Глубина LFO = 30 центов: получи вибрато. Затем увеличь Attack до 1 с.</li></ol></section>
+</main><footer>Учебная модель Web Audio. Фиксированный тракт, без физических патчей и измерения электрических цепей. Никаких внешних запросов и зависимостей.</footer>
+<script src="app.js"></script></body></html>

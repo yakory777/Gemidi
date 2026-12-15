@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "title": "Движение тембра",
+  "instances": {
+    "vco1": "vco",
+    "lfo": "lfo",
+    "filter": "vcf",
+    "out": "output"
+  },
+  "connections": [
+    {
+      "from": "vco1.out",
+      "to": "filter.in"
+    },
+    {
+      "from": "lfo.out",
+      "to": "filter.cv"
+    },
+    {
+      "from": "filter.lp",
+      "to": "out.in"
+    }
+  ],
+  "settings": {
+    "vco1": {
+      "wave": "saw"
+    },
+    "lfo": {
+      "rate_hz": 0.5
+    },
+    "filter": {
+      "cutoff_hz": 1500,
+      "cv_depth": "small"
+    }
+  },
+  "expected": "Яркость медленно изменяется."
+}
