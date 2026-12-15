@@ -1,0 +1,34 @@
+﻿Symbol;Part;Count
+Bus;Bus;4
+C;100n;11
+C;10n;3
+C;10u film;1
+C;1u film;7
+CD4013BE;CD4013BE;1
+CD4053BE;CD4053BE;1
+CP;100u;1
+CP;10u;8
+CP;47u;3
+Feed;Feed;9
+Fuse;F250mA;1
+LDR;GL5528;2
+LED;RED;3
+MCP6002;MCP6002-I/P;5
+Port;Port;23
+Pot;A10k log;1
+Pot;B100k;4
+Pot;B10k;5
+Pot;B470k;4
+Push;Push;1
+R;100k;4
+R;10k;10
+R;15k;2
+R;1M;1
+R;1k;15
+R;2.2k;1
+R;22k;1
+R;33k;1
+R;39k;1
+R;4.7k;6
+R;47k;5
+TLC555CP;TLC555CP;2

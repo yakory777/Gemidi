@@ -1,0 +1,5 @@
+﻿Ref;Symbol;Value
+J1;Port;C6 IO18
+R1;R;10k
+R2;R;10k
+J2;Port;NOISE OUT

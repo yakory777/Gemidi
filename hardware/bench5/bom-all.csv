@@ -1,0 +1,42 @@
+﻿Symbol;Part;Count
+Board;ESP32-C6-DevKitC-1 v1.2 (shared);1
+Bus;Bus;4
+C;100n;20
+C;10n;3
+C;10u film;1
+C;1u film;9
+C;220n film;1
+CD4013BE;CD4013BE;1
+CD4017BE;CD4017BE;1
+CD4053BE;CD4053BE;4
+CP;100u;1
+CP;10u;12
+CP;47u;5
+Diode;1N4148;4
+Feed;Feed;13
+Fuse;F250mA;1
+LDR;GL5528;2
+LED;RED;3
+MCP6002;MCP6002-I/P;7
+MCP6004;MCP6004-I/P;2
+Port;Port;37
+Pot;A10k log;1
+Pot;B100k;4
+Pot;B10k;5
+Pot;B470k;4
+Pot;B47k;4
+Push;Push;2
+R;100k;10
+R;10k;17
+R;15k;2
+R;1M;1
+R;1k;20
+R;2.2k;1
+R;220k;1
+R;22k;6
+R;33k;1
+R;39k;1
+R;4.7k;6
+R;47k;5
+R;5.6k;1
+TLC555CP;TLC555CP;2

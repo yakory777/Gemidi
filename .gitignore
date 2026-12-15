@@ -12,3 +12,7 @@ firmware/managed_components/
 *.log
 *.zip
 .venv/
+
+*.kicad_prl
+*.lck
+*-backups/

@@ -1,0 +1,11 @@
+﻿Ref;Symbol;Value
+J1;Feed;5V INPUT
+F1;Fuse;F250mA
+C1;CP;100u
+C2;C;100n
+R1;R;2.2k
+D1;LED;RED
+J2;Bus;PWR 1
+J3;Bus;PWR 2
+J4;Bus;PWR 3
+J5;Bus;PWR 4

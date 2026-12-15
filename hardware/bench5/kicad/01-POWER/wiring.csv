@@ -1,0 +1,21 @@
+﻿Ref;Pin;Pin name;Net
+J1;1;+5V;VIN
+J1;2;GND;GND
+F1;1;~;VIN
+F1;2;~;+5V
+C1;1;~;+5V
+C1;2;~;GND
+C2;1;~;+5V
+C2;2;~;GND
+R1;1;~;+5V
+R1;2;~;LED_A
+D1;1;K;GND
+D1;2;A;LED_A
+J2;1;+5V;+5V
+J2;2;GND;GND
+J3;1;+5V;+5V
+J3;2;GND;GND
+J4;1;+5V;+5V
+J4;2;GND;GND
+J5;1;+5V;+5V
+J5;2;GND;GND

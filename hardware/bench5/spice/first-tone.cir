@@ -1,0 +1,25 @@
+CHIMERA B5 - VCO + LINE, behavioral switch substitute for the TLC555
+* Hysteresis idealized at Vcc/3 and 2Vcc/3. No CONT, supply or startup model.
+* RV1 at 50k, line pot at full, external load = 10k.
+VCC vdd 0 5
+RA vdd dis 4.7k
+RB dis rate 10k
+Rpot rate timing 50k
+CT timing 0 100n ic=1.67
+SD dis 0 timing 0 TIMER OFF
+.model TIMER SW(Ron=30 Roff=1e10 Vt=2.5 Vh=0.833333)
+SQ logic 0 timing 0 TIMER OFF
+Rup vdd logic 10k
+Eout raw 0 logic 0 1
+R4 raw audio 15k
+R5 audio 0 10k
+Cline audio ac 1u
+Rline ac vol 33k
+Rlevel vol 0 10k
+Rjack vol jack 1k
+Rload jack 0 10k
+.tran 10u 300m 0 10u uic
+.measure tran t10 TRIG v(raw) VAL=2.5 RISE=15 TARG v(raw) VAL=2.5 RISE=25
+.measure tran freq PARAM='10/t10'
+.measure tran level PP v(jack) from=250m to=300m
+.end

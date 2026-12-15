@@ -1,0 +1,7 @@
+﻿Ref;Symbol;Value
+J1;Port;AUDIO IN
+C1;C;1u film
+R1;R;33k
+RV1;Pot;A10k log
+R2;R;1k
+J2;Port;LINE OUT

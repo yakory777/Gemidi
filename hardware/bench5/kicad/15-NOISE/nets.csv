@@ -1,0 +1,4 @@
+﻿Net;Join these pins
+IO18;J1.1, R1.1
+GND;J1.2, R2.2, J2.2
+NOISE;R1.2, R2.1, J2.1

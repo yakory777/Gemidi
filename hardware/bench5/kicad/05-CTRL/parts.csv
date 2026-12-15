@@ -1,0 +1,10 @@
+﻿Ref;Symbol;Value
+J1;Feed;POWER
+C1;CP;10u
+SW1;Push;NO
+R1;R;1k
+R2;R;47k
+J2;Port;GATE
+RV1;Pot;B10k
+R3;R;1k
+J3;Port;CV

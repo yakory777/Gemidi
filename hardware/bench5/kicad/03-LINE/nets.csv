@@ -1,0 +1,7 @@
+﻿Net;Join these pins
+IN;J1.1, C1.1
+GND;J1.2, RV1.1, J2.2
+AC;C1.2, R1.1
+TOP;R1.2, RV1.3
+VOL;RV1.2, R2.1
+LINE;R2.2, J2.1

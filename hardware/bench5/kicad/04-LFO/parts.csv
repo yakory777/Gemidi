@@ -1,0 +1,12 @@
+﻿Ref;Symbol;Value
+J1;Feed;POWER
+C1;C;100n
+C2;CP;10u
+U1;TLC555CP;TLC555CP
+R1;R;4.7k
+R2;R;22k
+RV1;Pot;B470k
+C3;C;10u film
+C4;C;10n
+R3;R;1k
+J2;Port;CLK

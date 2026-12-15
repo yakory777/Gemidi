@@ -1,0 +1,4 @@
+﻿Net;Join these pins
+IN;J1.1, R1.1
+GND;J1.2, R2.2, C1.2, J2.2
+ADC;R1.2, R2.1, C1.1, J2.1

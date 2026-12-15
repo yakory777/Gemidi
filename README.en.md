@@ -1,5 +1,7 @@
 # CHIMERA educational modular synthesizer
 
+**v0.2.0** · [B5 5 V breadboard circuits](hardware/bench5/README.md) include 16 editable KiCad projects with BOMs and wiring lists. No PCB or hardware validation. Do not mix the B5 bench series with the proposed bipolar system.
+
 A Russian-first starter repository for a physically modular sound-physics and
 electronics laboratory. Independent VCO, VCF, VCA, ADSR, LFO and utility cassettes;
 ESP32-C6 is the planned platform for digital modules and control.

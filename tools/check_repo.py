@@ -38,7 +38,7 @@ for path,p in data.items():
             if endpoints[0]!=endpoints[1]:fail(f'{path.name}: incompatible signal types {endpoints}')
         except (KeyError,ValueError) as exc:fail(f'{path.name}: invalid endpoint {exc}')
 for path in ROOT.rglob('*.csv'):
-    rows=list(csv.reader(path.open(encoding='utf-8',newline='')))
+    rows=list(csv.reader(path.open(encoding='utf-8-sig',newline=''),delimiter=';' if 'bench5' in path.parts else ','))
     if not rows or any(len(r)!=len(rows[0]) for r in rows):fail(f'{path}: malformed CSV')
 if errors:
     print('\n'.join(errors));sys.exit(1)

@@ -1,0 +1,6 @@
+﻿Ref;Symbol;Value
+J1;Port;CV IN
+R1;R;10k
+R2;R;5.6k
+C1;C;100n
+J2;Port;C6 IO0

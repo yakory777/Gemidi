@@ -1,0 +1,11 @@
+﻿Ref;Pin;Pin name;Net
+J1;1;SIG;IN
+J1;2;GND;GND
+R1;1;~;IN
+R1;2;~;ADC
+R2;1;~;ADC
+R2;2;~;GND
+C1;1;~;ADC
+C1;2;~;GND
+J2;1;SIG;ADC
+J2;2;GND;GND

@@ -1,0 +1,17 @@
+﻿ID;Module;Description;Jacks
+01-POWER;POWER    /    Распределение питания;Внешний стабилизированный источник 5,0 В с ограничением тока. Все выходы соединены параллельно.;J1 5V INPUT VIN,GND | J2 PWR 1 +5V,GND | J3 PWR 2 +5V,GND | J4 PWR 3 +5V,GND | J5 PWR 4 +5V,GND
+02-VCO;VCO    /    Генератор звука;Прямоугольник с регулировкой частоты. Вход MOD меняет пороги таймера и скважность.;J1 POWER +5V,GND | J2 PULSE LOGIC,GND | J3 AUDIO AUDIO,GND | J4 MOD MOD,GND
+03-LINE;LINE    /    Выход на активную акустику;Простейший пассивный выход. Сигнал проходит через разделительный конденсатор, делитель и регулятор уровня.;J1 AUDIO IN IN,GND | J2 LINE OUT LINE,GND
+04-LFO;LFO    /    Тактовый генератор;Медленный прямоугольный сигнал для CLK, Gate и оптических модулей.;J1 POWER +5V,GND | J2 CLK LOGIC,GND
+05-CTRL;CTRL    /    Кнопка и ручной CV;Кнопка формирует Gate на время удержания. Отдельная ручка задаёт постоянное управляющее напряжение.;J1 POWER +5V,GND | J2 GATE GATE,GND | J3 CV CV,GND
+06-MIX;MIX    /    Трёхканальный микшер;Инвертирующий сумматор с разделительными конденсаторами. Каналы работают только со звуковыми сигналами.;J1 POWER +5V,GND | J2 IN 1 IN1,GND | J3 IN 2 IN2,GND | J4 IN 3 IN3,GND | J5 AUDIO OUT OUT,GND
+07-VCA;VCA    /    Оптический регулятор уровня;Светодиод меняет сопротивление фоторезистора. Закрой пару от внешнего света непрозрачной трубкой.;J1 POWER +5V,GND | J2 AUDIO IN INPUT,GND | J3 AUDIO OUT OUT,GND | J4 CV 0-5V CV,GND
+08-VCF;VCF    /    Оптический ФНЧ;Светодиод меняет сопротивление фоторезистора. Закрой пару от внешнего света непрозрачной трубкой.;J1 POWER +5V,GND | J2 AUDIO IN INPUT,GND | J3 AUDIO OUT OUT,GND | J4 CV 0-5V CV,GND
+09-ADSR;ADSR    /    Генератор огибающей;CD4013 запоминает фазу атаки. CD4053 переключает три цепи заряда и разряда. MCP6002 буферизует выход и сравнивает уровни.;J1 POWER +5V,GND | J2 GATE IN GATE,GND | J3 ENV OUT OUT,GND
+10-UTIL;UTIL    /    Два буферных выхода;Повторитель A разгружает источник CV. Повторитель B передаёт сигнал с регулируемым ослаблением.;J1 POWER +5V,GND | J2 CV IN IN,GND | J3 DIRECT FULL,GND | J4 SCALE PART,GND
+11-HOLD;S&H    /    Выборка и хранение;Пока высокий Gate открыт, конденсатор отслеживает вход. На спаде он запоминает последнее значение.;J1 POWER +5V,GND | J2 CV IN IN,GND | J3 GATE IN GATE,GND | J4 CV OUT OUT,GND
+12-SEQ;SEQ    /    Четыре шага CV;После каждого нарастающего фронта CD4017 включает следующий потенциометр. Q4 возвращает счётчик на первый шаг.;J1 POWER +5V,GND | J2 CLK IN CLK,GND | J3 CV OUT OUT,GND
+13-RING;RING    /    Коммутационный модулятор;Прямоугольная несущая выбирает исходный или инвертированный сигнал. Обе ветви имеют одинаковое усиление по модулю.;J1 POWER +5V,GND | J2 X AUDIO X,GND | J3 Y LOGIC SEL,GND | J4 AUDIO OUT OUT,GND
+14-FOLD;FOLD    /    Сгиб волны;Сигнал отражается вокруг уровня 2,5 В. Встроенный детектор знака управляет аналоговым ключом.;J1 POWER +5V,GND | J2 X AUDIO X,GND | J3 AUDIO OUT OUT,GND
+15-NOISE;NOISE    /    Псевдослучайный шум;ESP32-C6-DevKitC-1 v1.2 с питанием от USB. Для этой функции с платы выводятся только GPIO18 и GND.;J1 C6 IO18 IO18,GND | J2 NOISE OUT NOISE,GND
+16-SCOPE;SCOPE    /    Индикатор медленных сигналов;Делитель для GPIO0 на ESP32-C6-DevKitC-1 v1.2. Результат выводится в Serial Plotter на компьютере.;J1 CV IN IN,GND | J2 C6 IO0 ADC,GND

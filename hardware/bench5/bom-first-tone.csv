@@ -1,0 +1,21 @@
+﻿Symbol;Part;Count
+Bus;Bus;4
+C;100n;3
+C;10n;1
+C;1u film;1
+CP;100u;1
+CP;10u;1
+Feed;Feed;2
+Fuse;F250mA;1
+LED;RED;1
+Port;Port;5
+Pot;A10k log;1
+Pot;B100k;1
+R;10k;2
+R;15k;1
+R;1k;2
+R;2.2k;1
+R;33k;1
+R;4.7k;1
+R;47k;1
+TLC555CP;TLC555CP;1
